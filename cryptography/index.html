@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantillas Gratuitas | Cracken Books & Emmanuelle Alvarado Jasso</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] },
+                    colors: { brand: { 400: '#38bdf8', 500: '#0ea5e9', 900: '#0f172a' } }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #0b1120; color: #f8fafc; }
+        .glass-panel { background: rgba(30, 41, 59, 0.65); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.09); }
+        .bg-grid { background-size: 40px 40px; background-image: linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px); }
+    </style>
+</head>
+<body class="antialiased bg-grid min-h-screen flex flex-col justify-between">
+
+    <!-- Barra Superior -->
+    <header class="border-b border-white/10 bg-slate-950/90 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="../" class="font-mono font-bold text-sm sm:text-base text-white flex items-center gap-2 hover:text-brand-400 transition">
+                <i class="fas fa-arrow-left text-brand-500"></i>
+                <span>~/volver-al-portafolio</span>
+            </a>
+            <span class="font-mono text-xs px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 font-bold">
+                DESCARGA DIRECTA PDF
+            </span>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="max-w-5xl mx-auto px-4 py-12 space-y-10 flex-1 w-full">
+        <div class="text-center space-y-3">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 font-mono text-xs font-bold border border-amber-500/20">
+                <i class="fas fa-cut"></i> Material Recortable y Recursos de Apoyo
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-white">Plantillas Gratuitas y Kits Imprimibles</h1>
+            <p class="text-slate-400 max-w-2xl mx-auto text-sm sm:text-base">
+                Descarga directa en formato PDF de alta resolución para imprimir, recortar y practicar los ejercicios de mis libros sin necesidad de registro.
+            </p>
+        </div>
+
+        <!-- Grid de Plantillas Descargables -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <!-- Plantilla 1: Kit Cryptography -->
+            <div class="glass-panel rounded-3xl p-6 border border-amber-500/30 flex flex-col justify-between space-y-6">
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="font-mono text-xs px-2.5 py-1 rounded bg-amber-500/10 text-amber-400 border border-amber-500/20 font-bold">
+                            CRYPTOGRAPHY VOL. 1
+                        </span>
+                        <i class="fas fa-dharmachakra text-2xl text-amber-400"></i>
+                    </div>
+                    <h2 class="text-xl font-bold text-white">Kit Físico de Criptografía Clásica</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Incluye el <strong>Disco Cifrador de Alberti</strong> (con alfabeto de 27 letras incluyendo la Ñ), la <strong>Rejilla de Cardano</strong>, plantillas para Escítala Espartana y tablas de frecuencia.
+                    </p>
+                    <ul class="text-xs font-mono text-slate-400 space-y-1 pt-2">
+                        <li><i class="fas fa-check text-emerald-400 mr-1.5"></i> Formato: PDF tamaño Carta / A4</li>
+                        <li><i class="fas fa-check text-emerald-400 mr-1.5"></i> Listo para imprimir y recortar</li>
+                    </ul>
+                </div>
+
+                <div class="space-y-2.5">
+                    <!-- Asegúrate de subir el archivo kit-criptografia-vol1.pdf dentro de la carpeta plantillas/ -->
+                    <a href="./kit-criptografia-vol1.pdf" download="Kit_Criptografia_CrackenBooks.pdf" class="w-full py-3.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20">
+                        <i class="fas fa-file-download text-base"></i> <span>Descargar Plantillas Gratis (PDF)</span>
+                    </a>
+                    <a href="../cryptography/" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-amber-400 border border-amber-500/30 font-bold text-xs transition flex items-center justify-center gap-2">
+                        <i class="fab fa-amazon"></i> <span>Ver Libro Completo en Amazon</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Plantilla 2: Muestra Ejercicios Cognitivos -->
+            <div class="glass-panel rounded-3xl p-6 border border-brand-500/30 flex flex-col justify-between space-y-6">
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="font-mono text-xs px-2.5 py-1 rounded bg-brand-500/10 text-brand-400 border border-brand-500/20 font-bold">
+                            ENTRENAMIENTO COGNITIVO
+                        </span>
+                        <i class="fas fa-brain text-2xl text-brand-400"></i>
+                    </div>
+                    <h2 class="text-xl font-bold text-white">Cuaderno Muestra: Agilidad Mental</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Selección gratuita de desafíos de lógica espacial, memoria operativa y laberintos de <em>Resistencia a la Demencia Cognitiva (Vol. 1)</em>.
+                    </p>
+                    <ul class="text-xs font-mono text-slate-400 space-y-1 pt-2">
+                        <li><i class="fas fa-check text-emerald-400 mr-1.5"></i> Formato: PDF imprimible</li>
+                        <li><i class="fas fa-check text-emerald-400 mr-1.5"></i> Ideal para adultos mayores y estudiantes</li>
+                    </ul>
+                </div>
+
+                <div class="space-y-2.5">
+                    <a href="./muestra-agilidad-mental.pdf" download="Muestra_Agilidad_Mental_CrackenBooks.pdf" class="w-full py-3.5 px-4 rounded-xl bg-brand-500 hover:bg-brand-400 text-slate-950 font-extrabold text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-brand-500/20">
+                        <i class="fas fa-file-download text-base"></i> <span>Descargar Muestra Gratis (PDF)</span>
+                    </a>
+                    <a href="https://www.amazon.com/author/emmanuellejasso" target="_blank" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700 font-bold text-xs transition flex items-center justify-center gap-2">
+                        <i class="fab fa-amazon text-amber-400"></i> <span>Ver Catálogo Cracken Books</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="border-t border-slate-800/70 py-6 text-center text-xs font-mono text-slate-500">
+        &copy; 2026 Emmanuelle Alvarado Jasso • Cracken Books
+    </footer>
+</body>
+</html>
